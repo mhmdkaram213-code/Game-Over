@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Nerko+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./CSS/all.min.css">
+<link rel="stylesheet" href="./CSS/bootstrap.min.css">
+<link rel="stylesheet" href="./CSS/style.css">
+<title>Game Over</title>
+</head>
+<body>
+<header>
+    <img src="./images/wraper.png" class="w-100" alt="">
+</header>
+<nav class="navbar position-sticky top-0 z-3 navbar-expand-lg bg-body-tertiary rounded-4">
+<div class="container">
+    <div class="logo-img d-flex align-items-center">
+        <img src="./images/logo-sm.png" alt="">
+        <a class="navbar-brand ms-2" href="#">GAME REVIEWS</a>
+    </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"> <a class="nav-link active" data-category="mmorpg" href="#">MMORPG</a></li>
+            <li class="nav-item"> <a class="nav-link" data-category="shooter" href="#">SHOOTER</a></li>
+            <li class="nav-item"> <a class="nav-link" data-category="sailing" href="#">SAILING</a></li>
+            <li class="nav-item"> <a class="nav-link" data-category="permadeath" href="#">PERMADEATH</a></li>
+            <li class="nav-item"> <a class="nav-link" data-category="superhero" href="#">SUPERHERO</a></li>
+            <li class="nav-item"> <a class="nav-link" data-category="pixel" href="#">PIXEL</a></li>
+        </ul>
+    </div>
+</div>
+</nav>
+
+<section>
+  <div class="container mt-5 px-4 px-md-5">
+    <div id="myDataGame" class="row gy-4 gx-4"></div>
+  </div>
+</section>
+
+<section>
+    <div id="myGameDetails" class="container d-none"></div>
+</section>
+
+<script src="JS/bootstrap.bundle.min.js"></script>
+<script type="module" src="JS/main.js"></script>
+</body>
+</html>

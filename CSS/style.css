@@ -1,0 +1,124 @@
+header img{
+    height: 180px;
+}
+body{
+    background-color: rgba(0, 0, 0, 0.85);
+}
+.navbar{
+    width: 75%;
+    margin: auto;
+    background-color:rgb(58, 73, 123) !important;
+}
+.navbar .logo-img img{
+    width: 15%;
+}
+.navbar .logo-img .navbar-brand{
+    color: white;
+    font-family: "Nerko One", cursive;
+    font-size: 25px;
+    font-weight: 500;
+    unicode-bidi: isolate;
+}
+.navbar-nav .nav-item .nav-link.active{
+    color: #09c;
+    font-family: "Comfortaa", cursive;
+    font-size: 12.25px;
+}
+.navbar-nav .nav-item .nav-link{
+    color: white;
+    font-family: "Comfortaa", cursive;
+    font-size: 12.25px;
+    transition: all 0.5s;
+}
+.navbar-nav .nav-item .nav-link:hover{
+    color: #09c;
+}
+.card-details{
+    transition: all 0.7s;
+}
+.card-details:hover{
+    transform: scale(1.05);
+}
+.card-details:hover .layer{
+    opacity: 0;
+}
+.card-details:hover .btn{
+    background-color: #09c !important;
+}
+.card{
+    color: white;
+}
+.card-details .btn{
+    background-color:rgb(58, 73, 123) !important; 
+    font-family: "Comfortaa", cursive;
+    font-size: 12px;
+    transition: all 0.7s;
+}
+.card-details .card-title{
+    font-family: "Nerko One", sans-serif;
+    font-size: 16px;
+}
+.card .card-text{
+    font-family: "Comfortaa", cursive;
+    font-size: 14px;
+    font-weight: 700;
+    color: rgb(146, 146, 146);
+}
+.card .layer{
+    width: 100%;
+    height: 50%;
+    background-color: rgba(54, 54, 54, 0.3);
+    transition: all 0.7s;
+}
+.list-group {
+    font-family: "Comfortaa", cursive;
+    font-size: 10.5px;
+}
+.header-details{
+    font-family: "Nerko One", sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+}
+.header-details i{
+   transition: all 0.7s;
+}
+.header-details i:hover{
+    color: rgb(167, 167, 167) !important;
+}
+.details h3{
+    font-family: "Nerko One", sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+}
+.details p{
+    font-family: "Comfortaa", cursive;
+    font-size: 16px;
+}
+.details .demo{
+    font-family: "Comfortaa", cursive;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px 8px;
+}
+.details .text{
+    font-family: "Comfortaa", cursive;
+    font-size: 14px;
+    line-height: 2;
+}
+.details .btn{
+    font-family: "Comfortaa", cursive;
+    font-size: 16px;
+}
+.card-text {
+  color: #ccc;
+  font-size: 14px;
+  line-height: 1.5;
+  height: 45px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; 
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis;
+}
+
+
